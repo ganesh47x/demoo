@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Guide India</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: rgb(248, 213, 255);
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            text-align: center;
+            margin: 20px;
+            color: rgb(255, 255, 255);
+            background-color: blueviolet;
+            padding: 25px;
+            /* border-radius: 1000px; */
+            border: 5px dashed rgb(63, 0, 122);
+        }
+        .places {
+            width: 90%;
+            margin: auto;
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: rgb(176, 219, 255);
+            width: 300px;
+            height: 400px;
+            padding: 15px;
+            margin: 20px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 10px gray;
+            position: relative;
+        }
+        .card button{
+            position: absolute;
+            bottom: 10px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            border-radius: 10px;
+        }
+        .card h2 {
+            margin-top: 10px;
+            color: darkred;
+        }
+        .card p {
+            margin-top: 10px;
+        }
+        .tips {
+            width: 90%;
+            margin: 30px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .tips h2 {
+            margin-bottom: 15px;
+        }
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        button{
+            background-color: rgb(0, 81, 255);
+            color: white;
+            padding: 5px 10px ;
+            border-radius: 10px;
+            border: none;
+        }
+        button a{
+            text-decoration: none;
+            color: white;
+        }
+        .name{
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="name">
+        Ganesh Kumar<br>
+        Urn: 2513998<br>
+        Branch: B.Tech CSE
+    </div>
+    <h1>Travel Guide of India</h1>
+    <div class="places">
+
+        <div class="card">
+            <img src="havamahal.jpg">
+            <h2>Hava Mahal</h2>
+            <p>
+                Hava Mahal is located in Jaipur. It is one of the most beautiful place to visit.
+            </p>
+            <button><a href="https://maps.app.goo.gl/qJRMAmyK4kkgGKDq8">View on Google Map</a></button>
+        </div>
+        
+        <div class="card">
+            <img src="manali.jpg">
+            <h2>Manali</h2>
+            <p>
+                Manali is famous for its mountains, stunning Himalayan scenery, adventure sports like paragliding in Solang Valle.
+            </p>
+            <button><a href="https://www.google.com/maps/place/Manali,+Himachal+Pradesh">View on Google Map</a></button>
+        </div>
+        <div class="card">
+            <img src="indiagate.png">
+            <h2>India Gate</h2>
+            <p>
+                India Gate in New Delhi is a majestic 42-meter-high war memorial honoring the 82,000 Indian and British soldiers who died in World War I and the Third Anglo-Afghan War
+            </p>
+            <button><a href="https://maps.app.goo.gl/GwoeVfpQjTHKssLDA">View on Google Map</a></button>
+        </div>
+
+        <div class="card">
+            <img src="kerla.jpg">
+            <h2>Kerala</h2>
+            <p>
+                Kerala is known for its backwaters, lush greenery, and houseboat cruises.
+            </p>
+            <button><a href="https://maps.app.goo.gl/Q7N4KAbHJgiLe1Se6">View on Google Map</a></button>
+        </div>
+        
+        <div class="card">
+            <img src="hampi.jpg">
+            <h2>Hampi</h2>
+            <p>
+                Hampi is famous for ancient temples, ruins, and giant boulders.
+            </p>
+            <button><a href="https://maps.app.goo.gl/xdMpzWgzGgMjzkXc7">View on Google Map</a></button>
+        </div>
+        
+        <div class="card">
+            <img src="spiti.jpg">
+            <h2>Spiti Vally</h2>
+            <p>
+                Spiti Valley is known for dramatic landscapes, monasteries, and high-altitude adventures.
+            </p>
+            <button><a href="https://maps.app.goo.gl/PZHWej9co3KUDsPB9">View on Google Map</a></button>
+        </div>
+    </div>
+    <footer>
+        Made by Ganesh Kumar
+    </footer>
+</body>
+</html>
